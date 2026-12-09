@@ -1,5 +1,31 @@
 # Changelog / 更新日志
 
+## 0.4.0 — 2026-12-09
+
+- 新增《生化危机 村庄》（RE8）支持：共享 Mod 资料库、多 Mod 组合、应用与回滚兼容的文件资源类 Mod；新增 RE8 单游戏购买，已有全游戏版用户自动获得村庄权益，无需重复购买。
+- 工具箱新增 3DM Mod 浏览能力，便于查找并导入兼容的文件资源类 Mod（仍须用户自行合法取得）。
+- 改善全部支持游戏的兼容性、转换、资源处理与应用，并改进旧缓存的更新处理。
+- 扩展部分 RE4 / RE3 / RE2 的导入与转换兼容（详情可在官网兼容列表查看具体新增的 Mod 明细）。示例：
+  - RE4：`No Time 4 Death`、`Berserker 4 Death`、`Naraka Cheongsam`…
+  - RE3：`Jill All Stars`、`Jill Super Cop`…
+  - RE2：`AK-12`、`Classic Zombie Sound (1998)`…
+- 已解锁相应游戏的玩家可提交自己在游戏中实测的 Mod 兼容结果，供其他人在官网兼容列表参考。
+- 更多 Mod 将持续兼容并加入支持；完整新增明细请见官网兼容列表：https://jacobmodmanager.app/zh/compatibility/
+
+不保证所有 Mod、组件组合、章节或存档完全兼容。RE2 与 RE3 暂时仅支持 Non-RT（非 RT）类型 Mod。不支持 REFramework、DLL、EXE 等代码注入类内容。游戏与 Mod 需由用户自行合法取得。
+
+- Add Resident Evil Village (RE8) support for the shared Mod library, multi-Mod composition, and applying/rolling back compatible file-resource Mods. A new RE8 purchase unlocks multi-Mod management; existing All Games owners receive Village access without another purchase.
+- Toolbox adds a 3DM Mod browser to help find and import compatible file-resource Mods (game/Mod files must still be obtained legally by the user).
+- Improve compatibility, conversion, resource processing, and deployment across supported games, and improve how older caches are updated.
+- Expand import/conversion compatibility for selected RE4 / RE3 / RE2 Mods (see the website compatibility list for the full set of newly supported Mods). Examples:
+  - RE4: `No Time 4 Death`, `Berserker 4 Death`, `Naraka Cheongsam`…
+  - RE3: `Jill All Stars`, `Jill Super Cop`…
+  - RE2: `AK-12`, `Classic Zombie Sound (1998)`…
+- Players who have unlocked the corresponding game can submit in-game compatibility results to the website compatibility list.
+- More Mods will continue to be made compatible and added over time. See the full list: https://jacobmodmanager.app/en/compatibility/
+
+Not all Mods, combinations, chapters, or saves are compatible. RE2 and RE3 currently support Non-RT Mods only. REFramework, DLL, EXE, and other code-injection content are unsupported. Games and Mods must be legally obtained separately.
+
 ## 0.3.0 — 2026-11-06
 
 - 官网版新增《生化危机 3》模块，社区版仍为每款游戏同时启用一个顶层 Mod 包。
