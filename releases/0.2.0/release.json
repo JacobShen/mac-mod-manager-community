@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "product": "Jacob Mod Manager",
+  "version": "0.2.0",
+  "build": "95",
+  "bundleIdentifier": "com.macmodmanager.app",
+  "distribution": "Developer ID",
+  "status": "notarized-and-stapled",
+  "generatedAt": "2026-09-21T09:13:02.485Z",
+  "source": {
+    "commit": "06a67b9c3d98e16a947fb710aaf1a5ab4b679924",
+    "tree": "clean"
+  },
+  "artifact": {
+    "file": "Jacob-Mod-Manager-0.2.0-build-95.dmg",
+    "size": 133637277,
+    "sha256": "fbf13cf35151460020057b74c1863d4877bda6009e7b86eeefba35de3bd1834d"
+  }
+}
