@@ -30,6 +30,7 @@ batch import and full multi-Mod management for the licensed game scope.
 
 ### Get help
 
+- **New user guide & tutorials**: visit the [official Help Center](https://jacobmodmanager.app/en/help/) for step-by-step illustrated guides, GIF walkthroughs, and video tutorials (first-time game linking, importing/enabling Mods, Mod Presets, compatibility sharing, and save conversion).
 - General software bug: use the **Software bug** issue form.
 - A Mod cannot be imported, converted, or installed: use the **Mod compatibility**
   issue form.
@@ -73,6 +74,7 @@ Jacob Mod Manager（原名 Mac Mod Manager）是一款原生 macOS Mod 管理工
 
 ### 获取帮助
 
+- **新手图文与视频教程**：首次使用建议先查阅[官网帮助中心](https://jacobmodmanager.app/zh/help/)（涵盖首次关联游戏、导入与启用 Mod、创建预设、分享兼容实测、存档转换等分步图文、GIF 动图与 B站视频指引）。
 - 普通软件错误：使用 **软件错误 / Software bug** 表单。
 - Mod 无法导入、转换或安装：使用 **Mod 兼容问题 / Mod compatibility** 表单。
 - 许可证、付款、退款、隐私，或包含个人信息的报告：请发送邮件到
@@ -89,6 +91,7 @@ Jacob Mod Manager（原名 Mac Mod Manager）是一款原生 macOS Mod 管理工
 
 ## Documentation / 文档
 
+- [Official Help Center (EN)](https://jacobmodmanager.app/en/help/) · [官网帮助中心（简体中文）](https://jacobmodmanager.app/zh/help/)
 - [Installation guide](docs/INSTALLATION.md) · [安装指南](docs/INSTALLATION.zh-CN.md)
 - [Known issues](docs/KNOWN_ISSUES.md) · [已知问题](docs/KNOWN_ISSUES.zh-CN.md)
 - [Roadmap / 支持路线图](docs/ROADMAP.md)
