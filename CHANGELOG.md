@@ -1,5 +1,65 @@
 # Changelog / 更新日志
 
+## 0.4.1 — 2026-12-23
+
+- 《生化危机 4 重制版》（RE4）：
+  - 新增替换里昂主线故事的艾达中文语音包兼容支持（`RE4R Leon To Ada All Chinese Voices`）。
+  - 修复大型改版 Mod《无暇赴死》（`No Time 4 Death`）与艾达服装 Mod 的兼容与加载问题，优化改版、角色替换与服装覆盖类 Mod 的默认优先级。
+  - 合集子组件现已纳入冲突检测与优先级处理；细分艾达服装槽位分类并自动刷新旧资料库标签。
+- 《生化危机 村庄》（RE8）：
+  - 官网正式版与开发版统一采用原生 Rust RE8 转换引擎与相同兼容性规则（移除内置 Python 运行时），确保多端转换行为一致。
+  - 扩展更多兼容 Mod 支持（涵盖角色替换、三女儿与夫人系列、第三人称相关、外观与敌人调整等）；完整新增明细见官网兼容列表。
+  - 兼容性规则更新后仅精准重新准备受影响的过期 Mod，并在底部展示共享进度。
+  - 新增伊森（Ethan Winters）分类；支持将 SMB 网络资料库导入中转至本地临时磁盘以提升稳定性。
+- 《生化危机 3 重制版》（RE3）与通用体验：
+  - 改用本地方式校验 RE3 游戏所有权，取消钥匙串手动授权提示；切游戏校验移出主线程，减少卡顿。
+  - RE8 与 RE3 统一“尽力跳过不兼容单文件”回退策略，导入时尽可能保留兼容资源。
+  - 批量导入支持跨批次累计总进度，并在进度面板中逐卡片显示等待中的 Mod。
+  - 优化关闭 Mod 速度，RE2 / RE3 / RE8 支持父子 Mod 级联关闭；队列忙碌时仍可打开 Mod 详情，修复预设预览图显示。
+  - 优化侧边栏切页流畅度、暗色模式下 Mod 卡片边框与悬停效果，以及设置页选择或重选游戏位置后的资料库即时自动刷新。
+
+不保证所有 Mod、组件组合、章节或存档完全兼容。RE2 与 RE3 暂时仅支持 Non-RT（非 RT）类型 Mod。不支持 REFramework、DLL、EXE 等代码注入类内容。游戏与 Mod 需由用户自行合法取得。更新后若旧 Mod 显示异常，可尝试重新导入原始 Mod 包以按新规则转换。
+
+### 常用链接 / Useful Links
+
+- 官网与下载：https://jacobmodmanager.app/zh/
+- 帮助中心与图文教程：https://jacobmodmanager.app/zh/help/
+- RE4 安装教程：https://jacobmodmanager.app/zh/guides/re4-mods/
+- Mod 兼容列表：https://jacobmodmanager.app/zh/compatibility/
+- 玩法工具包：https://jacobmodmanager.app/zh/mods/gameplay-suites/
+- 许可证与设备管理：https://jacobmodmanager.app/zh/license/
+- 支持与反馈：https://jacobmodmanager.app/zh/app-store-support/ · `support@jacobmodmanager.app`
+- 视频教程：Bilibili https://www.bilibili.com/video/BV17jbw63ExL?t=1.2 · YouTube https://youtu.be/lGyNAL1mXB8
+
+---
+
+- **Resident Evil 4 Remake (RE4):**
+  - Added compatibility for the Ada Chinese voice pack replacing Leon's main story voice (`RE4R Leon To Ada All Chinese Voices`).
+  - Fixed compatibility and loading issues between the overhaul Mod `No Time 4 Death` and Ada costume Mods, with structured default priority tiers for overhauls, character swaps, and costume overrides.
+  - Included collection child components in conflict detection and priority handling, refined Ada costume slot labels, and automatically refreshed legacy library tags.
+- **Resident Evil Village (RE8):**
+  - Unified the native Rust RE8 conversion engine and signed rule pipeline across Release and Dev builds (removing the embedded Python runtime) for consistent conversion behavior.
+  - Expanded compatibility for more Mods (character swaps, Daughters and Dimitrescu outfits, third-person tweaks, appearance and enemy adjustments). Full newly supported entries are listed on the website compatibility catalog.
+  - Rule updates now re-prepare only affected stale Mods with shared progress display.
+  - Added the Ethan Winters category and staged SMB network library imports through local temporary storage for improved reliability.
+- **Resident Evil 3 Remake (RE3) & General Improvements:**
+  - Replaced the RE3 Keychain ownership prompt with local verification and moved game-switch checks off the main thread for smoother switching.
+  - Unified per-file best-effort skip fallback across RE8 and RE3 to retain compatible resources.
+  - Shared batch import progress now accumulates queued batches and displays individual waiting Mod cards.
+  - Faster Mod disabling, parent-child add-on cascade on disable (RE2/RE3/RE8), Mod details kept openable while busy, and fixed RE8/RE3 preset previews.
+  - Smoother sidebar navigation, refined dark-mode Mod card borders and hover highlights, and immediate library verification auto-refresh after selecting or re-selecting a game location in Settings.
+
+Not all Mods, combinations, chapters, or saves are compatible. RE2 and RE3 currently support Non-RT Mods only. REFramework, DLL, EXE, and other code-injection content are unsupported. Games and Mods must be legally obtained separately. If an older import behaves unexpectedly after updating, re-import the original Mod archive to apply the latest conversion rules.
+
+- Website & Download: https://jacobmodmanager.app/en/
+- Help Center & Illustrated Guides: https://jacobmodmanager.app/en/help/
+- RE4 Installation Guide: https://jacobmodmanager.app/en/guides/re4-mods/
+- Mod Compatibility Catalog: https://jacobmodmanager.app/en/compatibility/
+- Gameplay Toolkits: https://jacobmodmanager.app/en/mods/gameplay-suites/
+- License & Device Management: https://jacobmodmanager.app/en/license/
+- Support & Feedback: https://jacobmodmanager.app/en/app-store-support/ · `support@jacobmodmanager.app`
+- Video Guides: YouTube https://youtu.be/lGyNAL1mXB8 · Bilibili https://www.bilibili.com/video/BV17jbw63ExL?t=1.2
+
 ## 0.4.0 — 2026-12-09
 
 - 新增《生化危机 村庄》（RE8）支持：共享 Mod 资料库、多 Mod 组合、应用与回滚兼容的文件资源类 Mod；新增 RE8 单游戏购买，已有全游戏版用户自动获得村庄权益，无需重复购买。

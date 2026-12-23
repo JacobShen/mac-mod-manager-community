@@ -15,7 +15,7 @@ code, or the proprietary application source.
 
 ### Current release
 
-- **0.4.0** adds Resident Evil Village (RE8), a 3DM Mod browser in Toolbox, and expanded RE4 / RE3 / RE2 compatibility. See [CHANGELOG.md](CHANGELOG.md) for details and examples; the full newly supported Mod list is on the [compatibility catalog](https://jacobmodmanager.app/en/compatibility/).
+- **0.4.1** adds RE4 `RE4R Leon To Ada All Chinese Voices`, fixes `No Time 4 Death` + Ada costume compatibility, unifies the native Rust RE8 conversion engine across Dev and Release builds, expands RE8 Mod support, and improves RE3 ownership verification, batch import progress, and Settings auto-refresh. See [CHANGELOG.md](CHANGELOG.md) for details; full newly supported Mod entries are on the [compatibility catalog](https://jacobmodmanager.app/en/compatibility/).
 - RE2 and RE3 currently support PC non-RT Mods only; RT-version Mods are not supported yet.
 - If an older import remains incompatible after updating, try re-importing the original Mod archive to apply the latest conversion rules.
 - Download it from [jacobmodmanager.app](https://jacobmodmanager.app/en/) or the matching GitHub Release.
@@ -30,7 +30,6 @@ batch import and full multi-Mod management for the licensed game scope.
 
 ### Get help
 
-- **New user guide & tutorials**: visit the [official Help Center](https://jacobmodmanager.app/en/help/) for step-by-step illustrated guides, GIF walkthroughs, and video tutorials (first-time game linking, importing/enabling Mods, Mod Presets, compatibility sharing, and save conversion).
 - General software bug: use the **Software bug** issue form.
 - A Mod cannot be imported, converted, or installed: use the **Mod compatibility**
   issue form.
@@ -60,7 +59,7 @@ Jacob Mod Manager（原名 Mac Mod Manager）是一款原生 macOS Mod 管理工
 
 ### 当前版本
 
-- **0.4.0** 新增《生化危机 村庄》（RE8）、工具箱 3DM Mod 浏览，并扩展 RE4 / RE3 / RE2 兼容。完整内容见 [CHANGELOG.md](CHANGELOG.md)；新增 Mod 明细见[官网兼容列表](https://jacobmodmanager.app/zh/compatibility/)。
+- **0.4.1** 新增 RE4 `RE4R Leon To Ada All Chinese Voices`、修复《无暇赴死》（`No Time 4 Death`）与艾达服装兼容、统一原生 Rust RE8 转换引擎并扩展 RE8 兼容 Mod 支持，同时改进 RE3 本地所有权校验、批量导入进度及设置页选完游戏后的即时刷新。完整内容见 [CHANGELOG.md](CHANGELOG.md)；新增 Mod 明细见[官网兼容列表](https://jacobmodmanager.app/zh/compatibility/)。
 - RE2 与 RE3 目前仅支持 PC 非 RT 版 Mod，RT 版暂不支持。
 - 更新后若旧 Mod 仍显示不兼容，可尝试重新导入原始 Mod 包，按新规则转换。
 - 请从 [jacobmodmanager.app](https://jacobmodmanager.app/zh/) 或对应的 GitHub Release 下载。
@@ -74,7 +73,6 @@ Jacob Mod Manager（原名 Mac Mod Manager）是一款原生 macOS Mod 管理工
 
 ### 获取帮助
 
-- **新手图文与视频教程**：首次使用建议先查阅[官网帮助中心](https://jacobmodmanager.app/zh/help/)（涵盖首次关联游戏、导入与启用 Mod、创建预设、分享兼容实测、存档转换等分步图文、GIF 动图与 B站视频指引）。
 - 普通软件错误：使用 **软件错误 / Software bug** 表单。
 - Mod 无法导入、转换或安装：使用 **Mod 兼容问题 / Mod compatibility** 表单。
 - 许可证、付款、退款、隐私，或包含个人信息的报告：请发送邮件到
@@ -91,7 +89,6 @@ Jacob Mod Manager（原名 Mac Mod Manager）是一款原生 macOS Mod 管理工
 
 ## Documentation / 文档
 
-- [Official Help Center (EN)](https://jacobmodmanager.app/en/help/) · [官网帮助中心（简体中文）](https://jacobmodmanager.app/zh/help/)
 - [Installation guide](docs/INSTALLATION.md) · [安装指南](docs/INSTALLATION.zh-CN.md)
 - [Known issues](docs/KNOWN_ISSUES.md) · [已知问题](docs/KNOWN_ISSUES.zh-CN.md)
 - [Roadmap / 支持路线图](docs/ROADMAP.md)
