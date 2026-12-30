@@ -10,7 +10,7 @@
   - 新增更多兼容 RE4 Mod 支持，详情见官网 Mod 兼容列表（https://jacobmodmanager.app/zh/compatibility/）。
 - 通用与界面体验：
   - 新增官方游戏签名完整性校验，更精准识别原生 Mac 正版游戏构建并展示清晰的验证错误提示。
-  - 工具箱中 3DM 与 Nexus 浏览卡片恢复 `Beta` 状态标识；优化 `nxm://` 链接响应与更新提示（改为内联提示，避免模态弹窗阻塞界面）。
+  - 优化工具箱中 3DM 与 Nexus 的 `nxm://` 链接响应与更新提示（改为内联提示，避免模态弹窗阻塞界面）。
   - 优化存档与备份列表命名展示（备份路径与详情更清晰），并修复 RE7 在设置与侧边栏之间的状态刷新与清理范围问题。
 
 不保证所有 Mod、组件组合、章节或存档完全兼容。RE2、RE3 与 RE7 目前仅支持 Non-RT（非 RT）类型 Mod。不支持 REFramework、DLL、EXE 等代码注入类内容。游戏与 Mod 需由用户自行合法取得。更新后若旧 Mod 显示异常，可尝试重新导入原始 Mod 包以按新规则转换。
@@ -36,7 +36,7 @@
   - Expanded compatibility for additional RE4 Mods; see the website Mod compatibility catalog for details (https://jacobmodmanager.app/en/compatibility/).
 - **General & UI Improvements:**
   - Added official game binary signature verification for RE2, RE3, RE7, and RE8 native Mac builds with clearer error reporting.
-  - Restored the `Beta` badge on 3DM and Nexus cards in Toolbox and routed `nxm://` handling and update notices inline instead of blocking modal sheets.
+  - Routed `nxm://` handling and update notices inline in Toolbox instead of blocking modal sheets.
   - Improved backup naming presentation and fixed RE7 status refresh and retained-archive cleanup scoping across Settings and Sidebar.
 
 Not all Mods, combinations, chapters, or saves are compatible. RE2, RE3, and RE7 currently support Non-RT Mods only. REFramework, DLL, EXE, and other code-injection content are unsupported. Games and Mods must be legally obtained separately. If an older import behaves unexpectedly after updating, re-import the original Mod archive to apply the latest conversion rules.

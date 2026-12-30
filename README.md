@@ -16,7 +16,7 @@ code, or the proprietary application source.
 
 ### Current release
 
-- **0.5.0** opens production **Resident Evil 7 biohazard (RE7)** support (native Rust RE7 engine + Toolbox save conversion), expands RE4 Mod compatibility, adds official game binary signature verification, and refines Toolbox `Beta` badges and inline `nxm://` routing. See [CHANGELOG.md](CHANGELOG.md) for details; full Mod entries are on the [compatibility catalog](https://jacobmodmanager.app/en/compatibility/).
+- **0.5.0** opens production **Resident Evil 7 biohazard (RE7)** support (native Rust RE7 engine + Toolbox save conversion), expands RE4 Mod compatibility, adds official game binary signature verification, and improves inline `nxm://` routing. See [CHANGELOG.md](CHANGELOG.md) for details; full Mod entries are on the [compatibility catalog](https://jacobmodmanager.app/en/compatibility/).
 - RE2, RE3, and RE7 currently support PC non-RT Mods only; RT-version Mods are not supported yet.
 - If an older import remains incompatible after updating, try re-importing the original Mod archive to apply the latest conversion rules.
 - Download it from [jacobmodmanager.app](https://jacobmodmanager.app/en/) or the matching GitHub Release.
@@ -60,7 +60,7 @@ Jacob Mod Manager（原名 Mac Mod Manager）是一款原生 macOS Mod 管理工
 
 ### 当前版本
 
-- **0.5.0** 正式开放**《生化危机 7》（RE7）**支持（原生 Rust RE7 转换引擎与工具箱存档双向转换），新增更多兼容 RE4 Mod 支持，加入官方游戏签名完整性校验，并优化工具箱 `Beta` 标识与内联 `nxm://` 提示。完整内容见 [CHANGELOG.md](CHANGELOG.md)；兼容明细见[官网兼容列表](https://jacobmodmanager.app/zh/compatibility/)。
+- **0.5.0** 正式开放**《生化危机 7》（RE7）**支持（原生 Rust RE7 转换引擎与工具箱存档双向转换），新增更多兼容 RE4 Mod 支持，加入官方游戏签名完整性校验，并优化内联 `nxm://` 提示。完整内容见 [CHANGELOG.md](CHANGELOG.md)；兼容明细见[官网兼容列表](https://jacobmodmanager.app/zh/compatibility/)。
 - RE2、RE3 与 RE7 目前仅支持 PC 非 RT 版 Mod，RT 版暂不支持。
 - 更新后若旧 Mod 仍显示不兼容，可尝试重新导入原始 Mod 包，按新规则转换。
 - 请从 [jacobmodmanager.app](https://jacobmodmanager.app/zh/) 或对应的 GitHub Release 下载。
