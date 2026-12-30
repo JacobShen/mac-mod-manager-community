@@ -1,5 +1,55 @@
 # Changelog / 更新日志
 
+## 0.5.0 — 2026-12-30
+
+- 《生化危机 7》（Resident Evil 7 biohazard / RE7）：
+  - 正式开放原生 Mac 版《生化危机 7》（US / Apple App Store 原生版本）支持：可导入、整理、转换与安全启用/关闭兼容的文件资源类 Mod。
+  - 原生 Rust RE7 转换引擎支持纹理（TEX）、RCOL、USER、MDF2 与 Non-RT `.mesh.32` 等核心资源，以及 Zoe 换装解析与嵌套包展开，并支持工具箱 Mac ↔ Steam PC 存档双向转换。
+  - 社区版可免费使用 RE7（每款游戏同时启用 1 个顶层 Mod 包）；全游戏版已授权用户自动解锁 RE7 全部功能，无需重复购买。
+- 《生化危机 4 重制版》（RE4）：
+  - 新增更多兼容 RE4 Mod 支持，详情见官网 Mod 兼容列表（https://jacobmodmanager.app/zh/compatibility/）。
+- 通用与界面体验：
+  - 新增官方游戏签名完整性校验，更精准识别原生 Mac 正版游戏构建并展示清晰的验证错误提示。
+  - 工具箱中 3DM 与 Nexus 浏览卡片恢复 `Beta` 状态标识；优化 `nxm://` 链接响应与更新提示（改为内联提示，避免模态弹窗阻塞界面）。
+  - 优化存档与备份列表命名展示（备份路径与详情更清晰），并修复 RE7 在设置与侧边栏之间的状态刷新与清理范围问题。
+
+不保证所有 Mod、组件组合、章节或存档完全兼容。RE2、RE3 与 RE7 目前仅支持 Non-RT（非 RT）类型 Mod。不支持 REFramework、DLL、EXE 等代码注入类内容。游戏与 Mod 需由用户自行合法取得。更新后若旧 Mod 显示异常，可尝试重新导入原始 Mod 包以按新规则转换。
+
+### 常用链接 / Useful Links
+
+- 官网与下载：https://jacobmodmanager.app/zh/
+- 帮助中心与图文教程：https://jacobmodmanager.app/zh/help/
+- RE4 安装教程：https://jacobmodmanager.app/zh/guides/re4-mods/
+- Mod 兼容列表：https://jacobmodmanager.app/zh/compatibility/
+- 玩法工具包：https://jacobmodmanager.app/zh/mods/gameplay-suites/
+- 许可证与设备管理：https://jacobmodmanager.app/zh/license/
+- 支持与反馈：https://jacobmodmanager.app/zh/app-store-support/ · `support@jacobmodmanager.app`
+- 视频教程：Bilibili https://www.bilibili.com/video/BV17jbw63ExL?t=1.2 · YouTube https://youtu.be/lGyNAL1mXB8
+
+---
+
+- **Resident Evil 7 biohazard (RE7):**
+  - Opened production support for the native Mac release of Resident Evil 7 biohazard (US / Mac App Store release): import, organize, convert, and safely enable/disable compatible file-resource Mods.
+  - Native Rust RE7 conversion engine supports TEX, RCOL, USER, MDF2, Non-RT `.mesh.32` resources, Zoe costume swap resolution, nested package expansion, and bidirectional Mac ↔ Steam PC save conversion in Toolbox.
+  - Community Edition supports RE7 free with one enabled top-level Mod package per game; existing All Games license holders automatically receive full RE7 access at no extra cost.
+- **Resident Evil 4 Remake (RE4):**
+  - Expanded compatibility for additional RE4 Mods; see the website Mod compatibility catalog for details (https://jacobmodmanager.app/en/compatibility/).
+- **General & UI Improvements:**
+  - Added official game binary signature verification for RE2, RE3, RE7, and RE8 native Mac builds with clearer error reporting.
+  - Restored the `Beta` badge on 3DM and Nexus cards in Toolbox and routed `nxm://` handling and update notices inline instead of blocking modal sheets.
+  - Improved backup naming presentation and fixed RE7 status refresh and retained-archive cleanup scoping across Settings and Sidebar.
+
+Not all Mods, combinations, chapters, or saves are compatible. RE2, RE3, and RE7 currently support Non-RT Mods only. REFramework, DLL, EXE, and other code-injection content are unsupported. Games and Mods must be legally obtained separately. If an older import behaves unexpectedly after updating, re-import the original Mod archive to apply the latest conversion rules.
+
+- Website & Download: https://jacobmodmanager.app/en/
+- Help Center & Illustrated Guides: https://jacobmodmanager.app/en/help/
+- RE4 Installation Guide: https://jacobmodmanager.app/en/guides/re4-mods/
+- Mod Compatibility Catalog: https://jacobmodmanager.app/en/compatibility/
+- Gameplay Toolkits: https://jacobmodmanager.app/en/mods/gameplay-suites/
+- License & Device Management: https://jacobmodmanager.app/en/license/
+- Support & Feedback: https://jacobmodmanager.app/en/app-store-support/ · `support@jacobmodmanager.app`
+- Video Guides: YouTube https://youtu.be/lGyNAL1mXB8 · Bilibili https://www.bilibili.com/video/BV17jbw63ExL?t=1.2
+
 ## 0.4.1 — 2026-12-23
 
 - 《生化危机 4 重制版》（RE4）：

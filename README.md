@@ -5,8 +5,9 @@
 ## English
 
 Jacob Mod Manager (formerly Mac Mod Manager) is a native macOS tool for importing, analyzing, converting,
-organizing, installing, and safely removing compatible game Mods. The released
-game modules are **Resident Evil 4**, **Resident Evil 2**, **Resident Evil 3**, and **Resident Evil Village** for macOS.
+organizing, installing, and safely removing compatible game Mods. All five V1
+game modules are now released for macOS: **Resident Evil 4**, **Resident Evil 2**,
+**Resident Evil 3**, **Resident Evil Village**, and **Resident Evil 7 biohazard**.
 
 This repository is the public home for Community Edition downloads, release
 notes, known issues, the support roadmap, and issue reports. It does **not**
@@ -15,8 +16,8 @@ code, or the proprietary application source.
 
 ### Current release
 
-- **0.4.1** adds RE4 `RE4R Leon To Ada All Chinese Voices`, fixes `No Time 4 Death` + Ada costume compatibility, unifies the native Rust RE8 conversion engine across Dev and Release builds, expands RE8 Mod support, and improves RE3 ownership verification, batch import progress, and Settings auto-refresh. See [CHANGELOG.md](CHANGELOG.md) for details; full newly supported Mod entries are on the [compatibility catalog](https://jacobmodmanager.app/en/compatibility/).
-- RE2 and RE3 currently support PC non-RT Mods only; RT-version Mods are not supported yet.
+- **0.5.0** opens production **Resident Evil 7 biohazard (RE7)** support (native Rust RE7 engine + Toolbox save conversion), expands RE4 Mod compatibility, adds official game binary signature verification, and refines Toolbox `Beta` badges and inline `nxm://` routing. See [CHANGELOG.md](CHANGELOG.md) for details; full Mod entries are on the [compatibility catalog](https://jacobmodmanager.app/en/compatibility/).
+- RE2, RE3, and RE7 currently support PC non-RT Mods only; RT-version Mods are not supported yet.
 - If an older import remains incompatible after updating, try re-importing the original Mod archive to apply the latest conversion rules.
 - Download it from [jacobmodmanager.app](https://jacobmodmanager.app/en/) or the matching GitHub Release.
 - The distributed application now uses the Jacob Mod Manager name; existing licenses continue to use the supported migration path.
@@ -51,7 +52,7 @@ because the repository is public. See [NOTICE.md](NOTICE.md).
 
 Jacob Mod Manager（原名 Mac Mod Manager）是一款原生 macOS Mod 管理工具，用于导入、分析、转换、整理、
 安装和安全移除兼容的游戏 Mod。目前已发布 macOS 版
-**《生化危机 4》**、**《生化危机 2》**、**《生化危机 3》**与**《生化危机 村庄》**游戏模块。
+**《生化危机 4》**、**《生化危机 2》**、**《生化危机 3》**、**《生化危机 村庄》**与**《生化危机 7》**全部五款 V1 游戏模块。
 
 本仓库是社区版下载、更新日志、已知问题、支持路线图和问题反馈的公开入口。
 仓库不会包含 CAPCOM 游戏文件、官方素材、第三方 Mod、许可证服务代码或软件
@@ -59,8 +60,8 @@ Jacob Mod Manager（原名 Mac Mod Manager）是一款原生 macOS Mod 管理工
 
 ### 当前版本
 
-- **0.4.1** 新增 RE4 `RE4R Leon To Ada All Chinese Voices`、修复《无暇赴死》（`No Time 4 Death`）与艾达服装兼容、统一原生 Rust RE8 转换引擎并扩展 RE8 兼容 Mod 支持，同时改进 RE3 本地所有权校验、批量导入进度及设置页选完游戏后的即时刷新。完整内容见 [CHANGELOG.md](CHANGELOG.md)；新增 Mod 明细见[官网兼容列表](https://jacobmodmanager.app/zh/compatibility/)。
-- RE2 与 RE3 目前仅支持 PC 非 RT 版 Mod，RT 版暂不支持。
+- **0.5.0** 正式开放**《生化危机 7》（RE7）**支持（原生 Rust RE7 转换引擎与工具箱存档双向转换），新增更多兼容 RE4 Mod 支持，加入官方游戏签名完整性校验，并优化工具箱 `Beta` 标识与内联 `nxm://` 提示。完整内容见 [CHANGELOG.md](CHANGELOG.md)；兼容明细见[官网兼容列表](https://jacobmodmanager.app/zh/compatibility/)。
+- RE2、RE3 与 RE7 目前仅支持 PC 非 RT 版 Mod，RT 版暂不支持。
 - 更新后若旧 Mod 仍显示不兼容，可尝试重新导入原始 Mod 包，按新规则转换。
 - 请从 [jacobmodmanager.app](https://jacobmodmanager.app/zh/) 或对应的 GitHub Release 下载。
 - 发布应用现使用 Jacob Mod Manager 名称；已有许可证继续使用受支持的迁移路径。
